@@ -56,4 +56,3 @@ def assignment_manager():
             print("Invalid choice. Try again.")
 
 
-assignment_manager()

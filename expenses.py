@@ -51,4 +51,3 @@ def expense_tracker():
             print("Invalid choice. Try again.")
 
 
-expense_tracker()
